@@ -1,8 +1,8 @@
 # BTC Race Bot — Dip-Recovery Ride
 
-![make.fun bounty](https://make.fun/badge/btc-race-24h-20261130-0200.svg)
-![rank](https://make.fun/badge/btc-race-24h-20261130-0200/jemmykurniawanz4-creator/btc-race-24h-20261130-0200/rank.svg)
-![reward](https://make.fun/badge/btc-race-24h-20261130-0200/jemmykurniawanz4-creator/btc-race-24h-20261130-0200/reward.svg)
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/jemmykurniawanz4-creator/btc-race-24h-20261130/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/jemmykurniawanz4-creator/btc-race-24h-20261130/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
 
 An entry for the make.fun bounty [Race a BTC trading bot live for 24 hours](https://make.fun/bounty/btc-race-24h-20261130-0200).
 
